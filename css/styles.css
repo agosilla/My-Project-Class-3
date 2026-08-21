@@ -1,14 +1,19 @@
-h1 {color:rgb(26, 195, 195, 0.5)}
+h1 {color: #baff29}
 
 /*If we want to work with transparency we have to work with rgb. We need to add a number between 0 and 1*/
 
-ul {color: rgb(57, 57, 57);}
-.items {color: gray;}
 
-h2 {color: #FED810;}
-#heading {color: #97fe10;}  
+h2 {color: #6290c3;}
 
-p {color: hsl(210, 75%, 50%);}
+h3 {color: #9FBCB1;} 
+
+p {color: black}
+#text {color: rgb(73, 73, 73)}
+
+em {color: #1a1b41}
+strong {color: #1a1b41}
+
+ul, ol {color: #29339b}
 
 /*It's a natural way to work with colors. The first number is the number of the wheel color, the second number is the % saturation*/
 
